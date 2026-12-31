@@ -1,0 +1,6 @@
+{
+  "name": "Hakimi Soccer",
+  "description": "Gestion hors ligne de l'association HAKIMI SOCCER – جمعية حكيمي سوكر لكرة القدم (adhérents, cotisations, finances, sauvegarde et fusion JSON, export CSV).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

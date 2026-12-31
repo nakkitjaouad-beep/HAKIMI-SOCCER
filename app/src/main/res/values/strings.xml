@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Hakimi Soccer</string>
+    <string name="club_name_fr">HAKIMI SOCCER</string>
+    <string name="club_name_ar">جمعية حكيمي سوكر لكرة القدم</string>
+    <string name="club_currency">DH</string>
+
+    <string name="nav_dashboard">Accueil</string>
+    <string name="nav_members">Adhérents</string>
+    <string name="nav_search">Recherche</string>
+    <string name="nav_finances">Finances</string>
+    <string name="nav_settings">Réglages</string>
+
+    <string name="cd_club_logo">Logo de l\'association Hakimi Soccer</string>
+    <string name="cd_back">Retour</string>
+    <string name="cd_add_member">Ajouter un adhérent</string>
+    <string name="cd_add_entry">Ajouter une opération financière</string>
+    <string name="cd_delete">Supprimer</string>
+    <string name="cd_edit">Modifier</string>
+    <string name="cd_print">Imprimer la fiche</string>
+    <string name="cd_call">Appeler</string>
+    <string name="cd_clear_search">Effacer la recherche</string>
+
+    <string name="action_cancel">Annuler</string>
+    <string name="action_confirm">Confirmer</string>
+    <string name="action_save">Enregistrer</string>
+    <string name="action_close">Fermer</string>
+    <string name="action_add">Ajouter</string>
+    <string name="action_delete">Supprimer</string>
+    <string name="action_edit">Modifier</string>
+    <string name="action_print">Imprimer</string>
+    <string name="action_ok">OK</string>
+</resources>
